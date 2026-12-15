@@ -7,8 +7,30 @@
    width="385.75333"
    height="90.708664"
    viewBox="0 0 385.75333 90.708664"
+   sodipodi:docname="Southco.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="1.5376929"
+     inkscape:cx="111.53072"
+     inkscape:cy="57.553753"
+     inkscape:window-width="1354"
+     inkscape:window-height="712"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
   <defs
      id="defs1">
     <clipPath
@@ -148,11 +170,5 @@
        style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
        transform="matrix(1.3333333,0,0,-1.3333333,205.22027,43.7396)"
        clip-path="url(#clipPath18)" />
-    <path
-       id="path19"
-       d="m 0,0 c 4.862,4.072 11.903,2.904 14.719,-2.597 2.794,-5.46 2.884,-11.129 -0.231,-16.533 -3.439,-5.967 -12.02,-6.161 -15.999,-0.541 C -4.971,-14.784 -4.998,-4.204 0,0"
-       style="fill:#fefefe;fill-opacity:1;fill-rule:nonzero;stroke:none"
-       transform="matrix(1.3333333,0,0,-1.3333333,74.408667,46.5392)"
-       clip-path="url(#clipPath20)" />
   </g>
 </svg>
