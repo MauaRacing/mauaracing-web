@@ -3,7 +3,7 @@ import { SelectorProps } from "../../../lib/util/selectorProps";
 export function Loading(props: SelectorProps) {
   return (
     <div
-      className={`row-start-${props.selectorsIndex} grid grid-rows-2 grid-cols-4`}
+      className={`grid grid-rows-2 grid-cols-4`}
     >
       <label
         htmlFor={"TeamSelector"}
