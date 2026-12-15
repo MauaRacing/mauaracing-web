@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="606.50403"
+   height="83.149597"
+   viewBox="0 0 606.50403 83.149597"
+   sodipodi:docname="Giba - Vetor.pdf"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050">
+    <inkscape:page
+       x="0"
+       y="0"
+       inkscape:label="1"
+       id="page1"
+       width="606.50403"
+       height="83.149597"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <g
+     id="layer-MC0"
+     inkscape:groupmode="layer"
+     inkscape:label="Camada 1">
+    <path
+       id="path1"
+       d="M 0,0 V -10.393 H 87.429 V -24.455 H 0 V -39.129 H 87.429 V -62.362 H 118.61 V 0 Z"
+       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       transform="matrix(1.3333333,0,0,-1.3333333,448.3572,4e-4)" />
+    <path
+       id="path2"
+       d="M 0,0 V -14.674 H 25.679 V -27.513 H -45.855 V 0 H -68.477 V -37.907 H 48.911 V 0 Z"
+       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       transform="matrix(1.3333333,0,0,-1.3333333,91.302,32.6068)" />
+    <path
+       id="path3"
+       d="m 0,0 v -15.866 h 22.622 v 5.473 h 71.533 v -5.473 h 23.233 V 0 Z"
+       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       transform="matrix(1.3333333,0,0,-1.3333333,0,4e-4)" />
+    <path
+       id="path4"
+       d="M 0,0 V -14.674 H 85.595 V -27.513 H 0 V -37.907 H 108.828 V 0 Z"
+       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       transform="matrix(1.3333333,0,0,-1.3333333,277.9812,32.6068)" />
+    <path
+       id="path5"
+       d="m 0,0 v -10.393 h 85.595 v -5.473 h 23.233 V 0 Z"
+       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       transform="matrix(1.3333333,0,0,-1.3333333,277.9812,4e-4)" />
+    <path
+       id="path6"
+       d="m 136.341,0 h 53.192 v 37.907 h -53.192 z"
+       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       transform="matrix(1.3333333,0,0,-1.3333333,0,83.1496)" />
+    <path
+       id="path7"
+       d="M 0,0 V -15.866 L 53.192,-15.865 53.191,0 Z"
+       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       transform="matrix(1.3333333,0,0,-1.3333333,181.788,4e-4)" />
+  </g>
+</svg>
